@@ -1,0 +1,42 @@
+export const LOCAL_TIPS = [
+  {
+    id: 'savak-peyniri',
+    title: 'Şavak Tulum Peyniri Nasıl Anlaşılır?',
+    category: 'Gastronomi',
+    icon: '🧀',
+    summary: 'Munzur ve Munzur Dağları\'nın bin bir çiçekli yaylalarında beslenen koyunların sütünden, hakiki deri tulumlarda olgunlaştırılır.',
+    content: 'Hakiki Şavak peyniri parlak beyaz değil, hafif krem/sarımsı renkte olur. Ağızda ufalanırken tereyağımsı yoğun bir lezzet ve hafif bir yayla kekiği kokusu bırakır. Çarşıdaki peynirciler pazarında tadım yapmadan almayın!',
+  },
+  {
+    id: 'munzur-bali',
+    title: 'Munzur Çiçek Balı & Geven Balı',
+    category: 'Doğal Lezzet',
+    icon: '🍯',
+    summary: '2000-3000 metre rakımlı el değmemiş Munzur yaylalarında yüzlerce endemik bitkiden toplanır.',
+    content: 'Tunceli balının en büyük özelliği, sanayi ve tarım ilacının olmadığı dağlarda üretilmesidir. Özellikle "Geven Balı" kristalize olabilen, boğazı yakmayan şifalı bir baldır. Kooperatiflerden veya güvenilir yerel arıcılardan temin edebilirsiniz.',
+  },
+  {
+    id: 'zerefet-babuko',
+    title: 'Zerefet (Babuko) Yeme Ritüeli',
+    category: 'Geleneksel Sofra',
+    icon: '🥟',
+    summary: 'Fırında pişirilen kalın ekmeğin içi oyulur, ufalanır, sarmısaklı süzme ayran/yoğurt ve bol köy tereyağı dökülür.',
+    content: 'Zerefet tek başına değil, bir tepsinin etrafında dostlarla birlikte kaşıklanır. En lezzetli kısmı, sarmısaklı yoğurt ve erimiş sarı köy tereyağının ekmek lokmalarına tamamen işlediği orta kısmıdır.',
+  },
+  {
+    id: 'munzur-adabi',
+    title: 'Munzur Suyuna Saygı & Kültür',
+    category: 'Kültürel Miras',
+    icon: '💧',
+    summary: 'Dersim inancında Munzur Çayı ve kaynak suları kutsal bir canlı varlık gibidir.',
+    content: 'Yöre halkı Munzur suyunu kirletmemeye, nehre çöp veya atık atmamaya büyük bir hürmet gösterir. Ziyaret yerlerinde (Ana Fatma, Gola Çetu) mum yakılır, dua edilir ve sessizliğe saygı duyulur. Bu doğa sevgisine ortak olmak gezinizi anlamlandırır.',
+  },
+  {
+    id: 'kitap-kultur',
+    title: 'Kitap & Sohbet Kültürü',
+    category: 'Şehir Yaşamı',
+    icon: '📚',
+    summary: 'Türkiye\'de kişi başına kitap okuma ve eğitim seviyesinin en yüksek olduğu illerin başında gelir.',
+    content: 'Kafelerde herkesin elinde kitap, gazete veya satranç tahtası görebilirsiniz. Bir kahvehaneye veya kafeye oturduğunuzda yan masayla memleket, edebiyat ve felsefe üzerine derin ve saygılı bir sohbete başlamak çok doğaldır.',
+  },
+];
